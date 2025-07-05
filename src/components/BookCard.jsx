@@ -2,6 +2,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import PaywallButton from './PaywallButton'
+import { Link } from 'react-router-dom'
 
 export default function BookCard({ title, cover, slug }) {
   return (
@@ -10,11 +11,13 @@ export default function BookCard({ title, cover, slug }) {
       whileHover={{ scale: 1.05 }}
       transition={{ type: 'spring', stiffness: 300 }}
     >
-      <img src={cover} alt={title} className="w-full h-64 object-cover" />
-      <div className="p-6">
-        <h3 className="text-2xl font-semibold mb-4">{title}</h3>
-        <PaywallButton text="Read Now" page={`#/checkout?book=${slug}`} />
-      </div>
+      <Link to={`/books/${slug}`}>
+        <img src={cover} alt={title} className="w-full h-64 object-cover" />
+        <div className="p-6">
+          <h3 className="text-2xl font-semibold mb-4">{title}</h3>
+          <PaywallButton text="Read Now" page={`/books/${slug}`} />
+        </div>
+      </Link>
     </motion.div>
   )
 }
