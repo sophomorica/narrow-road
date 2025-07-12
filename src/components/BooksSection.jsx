@@ -6,9 +6,9 @@ import booksData from '../data/books.json'
 
 export default function BooksSection() {
   return (
-    <section className="py-20 bg-gray-900 text-white">
+    <section className="py-20 bg-stone-50">
       <div className="container mx-auto px-6">
-        <h2 className="text-4xl font-bold mb-10 text-center">Our Modern Fables</h2>
+        <h2 className="text-4xl font-bold mb-10 text-center text-emerald-800 border-b-2 border-orange-500 pb-4 inline-block w-full">Our Modern Fables</h2>
         <motion.div
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
           initial="hidden"

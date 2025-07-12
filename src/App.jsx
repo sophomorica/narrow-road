@@ -12,13 +12,13 @@ import Footer from './components/Footer'
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-black text-white font-sans flex flex-col">
-        <nav className="bg-gray-900 p-4">
+      <div className="min-h-screen bg-stone-50 text-stone-800 font-sans flex flex-col">
+        <nav className="bg-stone-100 border-b-2 border-orange-500 p-4 shadow-sm">
           <div className="container mx-auto flex space-x-4">
-            <Link to="/" className="text-purple-400 hover:underline">Home</Link>
-            <Link to="/about" className="text-purple-400 hover:underline">About</Link>
-            <Link to="/books" className="text-purple-400 hover:underline">Books</Link>
-            <Link to="/journals" className="text-purple-400 hover:underline">Journals</Link>
+            <Link to="/" className="text-emerald-700 hover:text-orange-600 hover:underline transition-colors font-medium">Home</Link>
+            <Link to="/about" className="text-emerald-700 hover:text-orange-600 hover:underline transition-colors font-medium">About</Link>
+            <Link to="/books" className="text-emerald-700 hover:text-orange-600 hover:underline transition-colors font-medium">Books</Link>
+            <Link to="/journals" className="text-emerald-700 hover:text-orange-600 hover:underline transition-colors font-medium">Journals</Link>
           </div>
         </nav>
         <div className="flex-grow">
